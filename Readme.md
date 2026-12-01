@@ -4,3 +4,10 @@
 - I am using Linux as my OS so it will be slightly different from how I usually do things in the code editor.
 - A much better understanding of this is will help with backend and DevOps roles with public repos and better system design.
 
+# Lesson 1:
+
+- learnt about go syntax, it has similarities to C++
+- it starts with package main 
+- it then imports packages 
+- it has the main function like C++ "func main()" the executable of course 
+- it was fun using the bash linux commands on this one.
