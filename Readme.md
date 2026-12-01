@@ -11,3 +11,4 @@
 - it then imports packages 
 - it has the main function like C++ "func main()" the executable of course 
 - it was fun using the bash linux commands on this one.
+- learnt how to make a module in go and install it's dependencies using go mod tidy it is intersting, much manageable then C++ of course but will see
